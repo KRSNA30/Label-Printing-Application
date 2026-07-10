@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+
+# Spec + build scripts (optional - see note below)
+*.spec
+build.bat
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Uploads
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
