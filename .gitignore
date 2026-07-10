@@ -28,3 +28,5 @@ uploads/
 # OS files
 .DS_Store
 Thumbs.db
+
+docs/DATABASE_SCHEMA.md
